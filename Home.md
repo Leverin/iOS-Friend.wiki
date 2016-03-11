@@ -33,4 +33,10 @@ Keywords: uitableview tableview uitableviewcell cell cells remove delete empty u
                 print("Cell: \(cell) at indexPath: \(indexPath.row)")
             }
         }
-Keywords: uitableview tableview uitableviewcell cell cells indexPath row action click tap 
+Keywords: uitableview tableview uitableviewcell cell cells indexPath row action click tap
+
+
+# Keyboard manager
+https://github.com/hackiftekhar/IQKeyboardManager
+
+Keywords: UITextField keyboard dismiss handle animate hide covers move view
