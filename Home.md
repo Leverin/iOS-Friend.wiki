@@ -35,12 +35,6 @@ Keywords: uitableview tableview uitableviewcell cell cells remove delete empty u
         }
 Keywords: uitableview tableview uitableviewcell cell cells indexPath row action click tap
 
-
-# Keyboard manager
-https://github.com/hackiftekhar/IQKeyboardManager
-
-Keywords: UITextField keyboard dismiss handle animate hide covers move view
-
 ### Remove touch delays from a TableView
 
     func removeTouchDelayOnTableView() {
@@ -54,3 +48,8 @@ Keywords: UITextField keyboard dismiss handle animate hide covers move view
     }
 
 Keywords: UITableView delay touch uibutton button remove
+
+# Keyboard manager
+https://github.com/hackiftekhar/IQKeyboardManager
+
+Keywords: UITextField keyboard dismiss handle animate hide covers move view
