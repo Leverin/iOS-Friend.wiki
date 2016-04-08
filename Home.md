@@ -38,10 +38,10 @@ Keywords: uitableview tableview uitableviewcell cell cells indexPath row action 
 ### Remove touch delays from a TableView
 
     func removeTouchDelayOnTableView() {
-        //Might, but should not, need this as well: self.tableView.delaysContentTouches = false
-        for view in self.tableView.subviews {
-            if view is UIScrollView {
-                (view as? UIScrollView)!.delaysContentTouches = false
+        self.delaysContentTouches = false
+        for view in self.subviews {
+            if let scrollV = view as? UIScrollView {
+                scrollV.delaysContentTouches = false
                 break
             }
         }
