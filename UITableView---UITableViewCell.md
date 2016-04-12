@@ -1,4 +1,3 @@
-# UITableView
 
 ### Dismiss keyboard on tap
 
