@@ -2,7 +2,7 @@
 ### Dismiss keyboard on tap
 
     viewDidLoad() {
-       self.view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: "handleTap:"))
+       self.view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(YourViewController.handleTap(_:))))
     }
 
     func handleTap(sender: UITapGestureRecognizer) {
