@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=rjTS9fyWqdg
 
 ---
 
-### Proper way to setup UIScrollView to avoid constraint frustations
+### Proper way to setup UIScrollView to avoid constraint frustation
 
 (1) UIView
    --> (2) UIScrollView
