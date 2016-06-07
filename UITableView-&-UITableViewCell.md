@@ -47,3 +47,18 @@ Keywords: uitableview tableview uitableviewcell cell cells indexPath row action 
     }
 
 Keywords: UITableView delay touch uibutton button remove
+
+
+### Semi-transparent UITableView
+
+tableView.backgroundColor = UIColor(white: 1, alpha: 0.9)
+cell.backgroundColor = .clearColor()
+
+Keywords: UITableView semi transparent alpha opacity
+
+### Semi-transparent UITableViewCell
+
+tableView.backgroundColor = .clearColor()
+cell.backgroundColor = UIColor(white: 1, alpha: 0.9)
+
+Keywords: UITableViewCell semi transparent alpha opacity
