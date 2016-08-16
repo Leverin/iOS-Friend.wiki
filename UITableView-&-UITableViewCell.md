@@ -62,3 +62,7 @@ Keywords: UITableView semi transparent alpha opacity
     cell.backgroundColor = UIColor(white: 1, alpha: 0.9)
 
 Keywords: UITableViewCell semi transparent alpha opacity
+
+### Expand UITableViewCell
+
+https://littlebitesofcocoa.com/50-expanding-uitableviewcells
